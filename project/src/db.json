@@ -1,0 +1,364 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "X Lows MONOPOLY",
+      "price": 4299,
+      "category": "men",
+      "type": "drops",
+      "image": "https://preview.redd.it/what-are-your-views-on-comet-as-a-brand-and-also-product-v0-3b1lrybgdy8d1.png?auto=webp&s=2d187b2679e0b277cdd1ea09be147ce7784530b1",
+      "colors": ["Green", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 2,
+      "name": "X Lows CHESTNUT",
+      "price": 4299,
+      "category": "men",
+      "type": "aeon",
+      "image": "https://static.wixstatic.com/media/3323ea_8a06eb76b6ea43bbb5667398a7a4bd34~mv2.png/v1/fill/w_520,h_650,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3323ea_8a06eb76b6ea43bbb5667398a7a4bd34~mv2.png",
+      "colors": ["White", "Red", "Blue"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 3,
+      "name": "Aeon v2 AFFOGATO",
+      "price": 4999,
+      "category": "men",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/Lateral-View-min_50ac8978-9fec-4ecc-b489-ce4fd27d6e94.jpg?v=1698137107&width=1500",
+      "colors": ["Black", "White"],
+      "sizes": [4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 4,
+      "name": "Alter FRENCHMAN",
+      "price": 4999,
+      "category": "men",
+      "type": "members-club",
+      "image": "https://static.wixstatic.com/media/3323ea_a6ab1fefeeb54bd3a1c933bff94c4027~mv2.png/v1/fill/w_520,h_650,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3323ea_a6ab1fefeeb54bd3a1c933bff94c4027~mv2.png",
+      "colors": ["Black", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 5,
+      "name": "X Lows BLUEJAY",
+      "price": 4999,
+      "category": "men",
+      "type": "x-lows",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-view-min_409bf6b8-a55a-403e-b2ea-e208628a9884.jpg?v=1721106900&width=533",
+      "colors": ["Blue", "White", "Red"],
+      "sizes": [7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 6,
+      "name": "X Lows FLAMINGO",
+      "price": 6299,
+      "category": "men",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/Medial-view-min.jpg?v=1698131890&width=1946",
+      "colors": ["White"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 7,
+      "name": "X Lows ARCADE",
+      "price": 4299,
+      "category": "men",
+      "type": "members-club",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral_1_-min_8413eac7-38c7-4ab3-b983-d28f1b33a45c.jpg?v=1737452927&width=1946",
+      "colors": ["Green", "Beige"],
+      "sizes": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 8,
+      "name": "X Lows MAD SCIENTIST",
+      "price": 4999,
+      "category": "men",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-min_1ce59f50-0b17-4840-9e6f-46200635f279.jpg?v=1724736048&width=1946",
+      "colors": ["Orange", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 9,
+      "name": "X Lows MR CLAUS",
+      "price": 6299,
+      "category": "men",
+      "type": "aeon",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral_3_-min_062b9ed9-3d8e-47c1-85e4-dd2772ed17f9.jpg?v=1744801505&width=1946",
+      "colors": ["Navy", "Grey"],
+      "sizes": [7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 10,
+      "name": "Aeon v2 SANDMAN",
+      "price": 4299,
+      "category": "men",
+      "type": "members-club",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-min_a5d4200b-4479-44b0-9ec4-706ad5bb7899.jpg?v=1720152292&width=533",
+      "colors": ["Brown", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 11,
+      "name": "X Lows SONIC",
+      "price": 4999,
+      "category": "men",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/Lateral-view-min_9a4209bb-0bbf-4106-ac5b-82fe2b8d8065.jpg?v=1698138663",
+      "colors": ["Green", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 12,
+      "name": "Alter JUGNU",
+      "price": 6299,
+      "category": "men",
+      "type": "alter",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-min_f5bd769d-86e7-43c4-bf69-9c1928059d07.jpg?v=1727439551&width=1946",
+      "colors": ["Black", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 13,
+      "name": "Alter BUMBLEBEE",
+      "price": 4299,
+      "category": "men",
+      "type": "alter",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateralfix02-min.jpg?v=1755094252&width=533",
+      "colors": ["Yellow", "White"],
+      "sizes": [3, 4, 5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 14,
+      "name": "X Lows BARBIE",
+      "price": 4999,
+      "category": "men",
+      "type": "x-lows",
+      "image": "https://www.wearcomet.com/cdn/shop/files/Lateral-view-min_222010c4-2c65-4394-8a6b-97b60dcfe0d6.jpg?v=1710688267&width=1946",
+      "colors": ["Pink", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 15,
+      "name": "X Lows ORANGE SODA",
+      "price": 6299,
+      "category": "men",
+      "type": "aeon",
+      "image": "https://10hillsstudio.com/cdn/shop/files/lateral-min_2e18e8da-4344-49a8-84aa-10a989ba3457.jpg?v=1753354114",
+      "colors": ["Orange", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 16,
+      "name": "X Lows MIDNIGHT",
+      "price": 4299,
+      "category": "men",
+      "type": "x-lows",
+      "image": "https://d12d6l12s3d372.cloudfront.net/Comet_Jugnu_56c891c787.jpg",
+      "colors": ["Blue", "White"],
+      "sizes": [7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 17,
+      "name": "X Lows EMERALD",
+      "price": 4999,
+      "category": "men",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-min_1e85aa22-8d28-4c12-a14e-b34333eca589.jpg?v=1724918915&width=533",
+      "colors": ["Green", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 18,
+      "name": "X Lows SANTA",
+      "price": 6299,
+      "category": "men",
+      "type": "aeon",
+      "image": "https://www.wearcomet.com/cdn/shop/files/santa-min.jpg?v=1736237241&width=1920",
+      "colors": ["Yellow", "Grey"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 19,
+      "name": "X Lows PEARL",
+      "price": 4299,
+      "category": "men",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral_3_-min_1.jpg?v=1743743576&width=1946",
+      "colors": ["White"],
+      "sizes": [5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": 20,
+      "name": "X Lows RETRO",
+      "price": 4999,
+      "category": "men",
+      "type": "alter",
+      "image": "https://www.wearcomet.com/cdn/shop/files/3_0007_lateral-min.jpg?v=1747974281&width=1920",
+      "colors": ["Brown", "White"],
+      "sizes": [6, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 21,
+      "name": "X Lows MONOPOLY PINK",
+      "price": 6299,
+      "category": "women",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/NEW_MAIN_1_0006_LATERAL-min.jpg?v=1760005315&width=533",
+      "colors": ["Pink", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 22,
+      "name": "Aeon v2 CLASSIC",
+      "price": 4299,
+      "category": "women",
+      "type": "aeon",
+      "image": "https://www.wearcomet.com/cdn/shop/files/Lateral-min_f8babf2b-6e72-4aaf-9bb3-b6e953ce2ba2.jpg?v=1758631133&width=533",
+      "colors": ["White", "Black"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 23,
+      "name": "X Lows CLOUD",
+      "price": 4999,
+      "category": "women",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-main-min.jpg?v=1746504769&width=533",
+      "colors": ["White", "Black"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 24,
+      "name": "X Lows LAVENDER",
+      "price": 6299,
+      "category": "women",
+      "type": "members-club",
+      "image": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/lateral-min_1019834f-207e-4ac6-a72a-295e50c822d6.jpg?v=1758701097",
+      "colors": ["Pink", "White", "Purple"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 25,
+      "name": "X Lows OCEAN",
+      "price": 4299,
+      "category": "women",
+      "type": "x-lows",
+      "image": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/LATERAL-min_a79cdd84-7d5f-4bf1-b096-af6af99256a3.jpg?v=1756725140",
+      "colors": ["Blue", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 26,
+      "name": "Aeon v2 ROSE",
+      "price": 4999,
+      "category": "women",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/0007_Sandman-min.jpg?v=1754657460&width=533",
+      "colors": ["Pink", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 27,
+      "name": "Aeon v2 MINT",
+      "price": 6299,
+      "category": "women",
+      "type": "aeon",
+      "image": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/LATEARL-min_5efe3957-4a3a-402d-8a44-6bf2c1e18ea6.jpg?v=1756725214",
+      "colors": ["White", "Green"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 28,
+      "name": "Alter BLOSSOM",
+      "price": 4299,
+      "category": "women",
+      "type": "alter",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral_3_-min_ede0b4a9-1329-4a5b-9a54-01dbb95991d7.jpg?v=1746678351&width=533",
+      "colors": ["Pink", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 29,
+      "name": "X Lows MONOCHROME",
+      "price": 4999,
+      "category": "women",
+      "type": "drops",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral_2_-min_c09f9e33-5c0c-4472-8085-086f8a92dffa.jpg?v=1737975828&width=533",
+      "colors": ["White", "Black"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 30,
+      "name": "X Lows SHADOW",
+      "price": 6299,
+      "category": "women",
+      "type": "members-club",
+      "image": "https://www.wearcomet.com/cdn/shop/files/LATERAL-min_44d0323d-256e-4344-a334-2f01342ed8e4.jpg?v=1758690395&width=533",
+      "colors": ["Black", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 31,
+      "name": "X Lows CRIMSON",
+      "price": 4299,
+      "category": "women",
+      "type": "x-lows",
+      "image": "https://10hillsstudio.com/cdn/shop/files/4_1_-min_9b78abd8-0d9c-4c38-b16c-54fd71226305.jpg?v=1753352457&width=1946",
+      "colors": ["White", "Red"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 32,
+      "name": "Alter SONIC PINK",
+      "price": 4999,
+      "category": "women",
+      "type": "alter",
+      "image": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/sonic_fix.jpg?v=1754982457",
+      "colors": ["Pink", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 33,
+      "name": "Aeon v2 SILVER",
+      "price": 6299,
+      "category": "women",
+      "type": "aeon",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral_3-min_48495e88-fb95-4915-b056-9f98a39ec0aa.jpg?v=1748783336&width=533",
+      "colors": ["Silver", "White"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 34,
+      "name": "X Lows VINTAGE",
+      "price": 4299,
+      "category": "women",
+      "type": "members-club",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-min_a5d4200b-4479-44b0-9ec4-706ad5bb7899.jpg?v=1720152292&width=533",
+      "colors": ["White", "Black"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": 34,
+      "name": "Amen S VINTAGE",
+      "price": 4299,
+      "category": "women",
+      "type": "members-club",
+      "image": "https://www.wearcomet.com/cdn/shop/files/sierra_new-min.jpg?v=1758695720&width=533",
+      "colors": ["White", "Black"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    },
+     {
+      "id": 34,
+      "name": "Aeon v2 MAPLE",
+      "price": 4299,
+      "category": "women",
+      "type": "members-club",
+      "image": "https://www.wearcomet.com/cdn/shop/files/lateral-min_195787fe-ebf5-4e2d-89d2-3e7b2dd5b1fd.jpg?v=1747924885&width=1946",
+      "colors": ["White", "Black"],
+      "sizes": [5, 6, 7, 8, 9, 10]
+    }
+  ]
+}
